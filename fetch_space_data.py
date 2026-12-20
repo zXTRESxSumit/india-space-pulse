@@ -3,6 +3,8 @@
 import json
 import math
 import sys
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -37,10 +39,19 @@ def compute_orbit(mean_motion_rev_day: float, ecc: float) -> dict:
     }
 
 
-def fetch_json(url: str) -> object:
+def fetch_json(url: str, retries: int = 3, timeout: int = 30) -> object:
     req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            last_err = exc
+            print(f"[warn] attempt {attempt}/{retries} failed for {url}: {exc}")
+            if attempt < retries:
+                time.sleep(2 * attempt)
+    raise last_err
 
 
 def fetch_launches() -> dict:
@@ -104,7 +115,11 @@ def fetch_satellites() -> list:
     seen_norad = set()
 
     for prefix, operator in prefixes:
-        rows = fetch_json(f"https://celestrak.org/NORAD/elements/gp.php?NAME={prefix}&FORMAT=JSON")
+        try:
+            rows = fetch_json(f"https://celestrak.org/NORAD/elements/gp.php?NAME={prefix}&FORMAT=JSON")
+        except Exception as exc:
+            print(f"[warn] skipping CelesTrak prefix {prefix}: {exc}")
+            continue
         for r in rows:
             name = r.get("OBJECT_NAME", "")
             norad = r.get("NORAD_CAT_ID")
@@ -150,6 +165,19 @@ def main() -> None:
 
     out_dir = Path(__file__).parent / "data"
     out_dir.mkdir(parents=True, exist_ok=True)
+    out_file = out_dir / "india_space_pulse.json"
+    prev = {}
+    if out_file.exists():
+        try:
+            prev = json.loads(out_file.read_text(encoding="utf-8"))
+        except Exception:
+            prev = {}
+
+    sats = fetch_satellites()
+    if not sats and prev.get("satellites"):
+        print("[warn] CelesTrak returned no satellites; keeping previous cached list.")
+        sats = prev["satellites"]
+
     payload = {
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
         "sources": {
@@ -157,9 +185,8 @@ def main() -> None:
             "orbits": "https://celestrak.org/NORAD/elements/gp.php",
         },
         "launches": fetch_launches(),
-        "satellites": fetch_satellites(),
+        "satellites": sats,
     }
-    out_file = out_dir / "india_space_pulse.json"
     out_file.write_text(json.dumps(payload, indent=2), encoding="utf-8")
     print(
         f"Saved {out_file} | upcoming={len(payload['launches']['upcoming'])} "
