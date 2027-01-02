@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01 04:56 UTC",
+  "generated_utc": "2027-01-02 04:28 UTC",
   "sources": {
     "launches": "https://ll.thespacedevs.com/2.2.0/launch/",
     "orbits": "https://celestrak.org/NORAD/elements/gp.php"
@@ -51,17 +51,6 @@
         "official_url": "https://www.isro.gov.in"
       },
       {
-        "name": "LVM-3 | Gaganyaan-4",
-        "net": "2027-12-31T00:00:00Z",
-        "status": "TBD",
-        "provider": "Indian Space Research Organization",
-        "provider_logo": "",
-        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk2520iii_image_20190604000938.jpg",
-        "pad": "Satish Dhawan Space Centre Second Launch Pad",
-        "mission": "First crewed flight of the Gaganyaan capsule.",
-        "official_url": "https://www.isro.gov.in"
-      },
-      {
         "name": "LVM-3 | Chandrayaan-4 First Launch",
         "net": "2027-12-31T00:00:00Z",
         "status": "TBD",
@@ -93,6 +82,17 @@
         "pad": "Satish Dhawan Space Centre Second Launch Pad",
         "mission": "Chandrayaan-4 is a planned lunar sample-return mission of Indian Space Research Organisation (ISRO) and will be the fourth mission of its Chandrayaan programme. The mission consist of five modules, namely the DM (Descender Module), AM (Ascender Module), TM (Transfer Module), RM (Re-entry Module) and PM (Propulsion Module). The planned mission life is 1 lunar day and the landing site will be near the Lunar South Pole.\r\n\r\nThe second launch will lift the TM (Transfer Module), RM (Re-entry Module) and PM (Propulsion Module) to orbit.",
         "official_url": "https://www.isro.gov.in"
+      },
+      {
+        "name": "GSLV Mk II | IRNSS-1N (NVS-05)",
+        "net": "2027-12-31T00:00:00Z",
+        "status": "TBD",
+        "provider": "Indian Space Research Organization",
+        "provider_logo": "",
+        "image_url": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/gslv2520mk252_image_20240101090337.jpg",
+        "pad": "Satish Dhawan Space Centre Second Launch Pad",
+        "mission": "This is a replacement satellite for the Indian Regional Navigation Satellite System. The constellation will provide India with an alternative to GPS and will be used for military and civilian use. Located at a geosynchronous orbit, the system will be operated by the Indian government.",
+        "official_url": "https://www.isro.gov.in"
       }
     ],
     "recent": [
@@ -117,7 +117,7 @@
       "operator": "Pixxel",
       "orbit_type": "LEO",
       "inclination_deg": 97.69,
-      "epoch": "2026-12-31T19:31:25.211136",
+      "epoch": "2027-01-01T22:52:13.116576",
       "period_min": 96.46,
       "perigee_km": 583.6,
       "apogee_km": 594.3,
@@ -130,9 +130,9 @@
       "operator": "Pixxel",
       "orbit_type": "LEO",
       "inclination_deg": 97.71,
-      "epoch": "2026-12-31T18:31:15.146112",
+      "epoch": "2027-01-01T21:52:14.143584",
       "period_min": 96.47,
-      "perigee_km": 585.7,
+      "perigee_km": 585.8,
       "apogee_km": 593.2,
       "velocity_kms": 7.56
     },
@@ -143,10 +143,10 @@
       "operator": "Pixxel",
       "orbit_type": "LEO",
       "inclination_deg": 97.75,
-      "epoch": "2026-12-31T19:02:43.208160",
+      "epoch": "2027-01-01T22:23:45.420576",
       "period_min": 96.47,
-      "perigee_km": 587.7,
-      "apogee_km": 591.6,
+      "perigee_km": 587.6,
+      "apogee_km": 591.7,
       "velocity_kms": 7.56
     },
     {
@@ -156,10 +156,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 37.38,
-      "epoch": "2026-12-31T19:56:26.433600",
-      "period_min": 91.97,
-      "perigee_km": 368.4,
-      "apogee_km": 373.5,
+      "epoch": "2027-01-01T23:29:09.962592",
+      "period_min": 91.96,
+      "perigee_km": 368.2,
+      "apogee_km": 373.0,
       "velocity_kms": 7.69
     },
     {
@@ -169,10 +169,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.41,
-      "epoch": "2026-12-31T19:31:25.661280",
+      "epoch": "2027-01-01T22:23:44.502144",
       "period_min": 94.78,
-      "perigee_km": 500.1,
-      "apogee_km": 515.9,
+      "perigee_km": 500.0,
+      "apogee_km": 516.0,
       "velocity_kms": 7.61
     },
     {
@@ -182,10 +182,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.42,
-      "epoch": "2026-12-31T20:23:47.369184",
+      "epoch": "2027-01-01T21:41:16.369152",
       "period_min": 94.78,
-      "perigee_km": 501.7,
-      "apogee_km": 514.4,
+      "perigee_km": 501.6,
+      "apogee_km": 514.5,
       "velocity_kms": 7.61
     },
     {
@@ -195,7 +195,7 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.48,
-      "epoch": "2026-12-31T19:35:23.039232",
+      "epoch": "2027-01-01T22:27:44.694144",
       "period_min": 94.78,
       "perigee_km": 505.9,
       "apogee_km": 510.4,
@@ -208,10 +208,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.47,
-      "epoch": "2026-12-31T20:01:22.288800",
+      "epoch": "2027-01-01T22:53:43.700064",
       "period_min": 94.78,
       "perigee_km": 506.2,
-      "apogee_km": 510.1,
+      "apogee_km": 510.0,
       "velocity_kms": 7.61
     },
     {
@@ -221,10 +221,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.45,
-      "epoch": "2026-12-31T19:15:08.302752",
+      "epoch": "2027-01-01T23:42:18.996768",
       "period_min": 94.78,
       "perigee_km": 507.9,
-      "apogee_km": 508.3,
+      "apogee_km": 508.2,
       "velocity_kms": 7.61
     },
     {
@@ -234,10 +234,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.51,
-      "epoch": "2026-12-31T06:50:57.220800",
+      "epoch": "2027-01-02T00:07:31.490976",
       "period_min": 95.19,
-      "perigee_km": 526.7,
-      "apogee_km": 529.0,
+      "perigee_km": 526.6,
+      "apogee_km": 529.1,
       "velocity_kms": 7.6
     },
     {
@@ -247,10 +247,10 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.52,
-      "epoch": "2026-12-31T13:13:53.817312",
+      "epoch": "2027-01-01T18:12:53.249760",
       "period_min": 96.55,
       "perigee_km": 591.7,
-      "apogee_km": 595.1,
+      "apogee_km": 595.2,
       "velocity_kms": 7.56
     },
     {
@@ -260,9 +260,9 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.74,
-      "epoch": "2026-12-31T19:45:41.893920",
-      "period_min": 97.34,
-      "perigee_km": 623.0,
+      "epoch": "2027-01-01T21:44:00.731328",
+      "period_min": 97.33,
+      "perigee_km": 622.9,
       "apogee_km": 639.3,
       "velocity_kms": 7.54
     },
@@ -273,7 +273,7 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 97.97,
-      "epoch": "2026-12-31T20:52:07.775616",
+      "epoch": "2027-01-01T22:51:15.412608",
       "period_min": 97.39,
       "perigee_km": 626.5,
       "apogee_km": 640.7,
@@ -286,7 +286,7 @@
       "operator": "ISRO",
       "orbit_type": "LEO",
       "inclination_deg": 98.35,
-      "epoch": "2026-12-31T20:38:47.994144",
+      "epoch": "2027-01-01T23:11:59.901792",
       "period_min": 99.52,
       "perigee_km": 733.8,
       "apogee_km": 737.2,
@@ -299,9 +299,9 @@
       "operator": "ISRO",
       "orbit_type": "MEO",
       "inclination_deg": 3.67,
-      "epoch": "2026-12-31T18:27:53.429760",
+      "epoch": "2027-01-01T20:41:11.040576",
       "period_min": 1206.87,
-      "perigee_km": 26191.8,
+      "perigee_km": 26191.6,
       "apogee_km": 36150.5,
       "velocity_kms": 3.26
     },
@@ -312,10 +312,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 12.86,
-      "epoch": "2026-12-31T11:04:53.198112",
+      "epoch": "2027-01-01T21:23:59.042112",
       "period_min": 1386.99,
       "perigee_km": 33839.2,
-      "apogee_km": 35800.3,
+      "apogee_km": 35800.6,
       "velocity_kms": 3.11
     },
     {
@@ -325,10 +325,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.59,
-      "epoch": "2026-12-31T20:53:13.562304",
+      "epoch": "2027-01-01T23:11:48.345792",
       "period_min": 1436.1,
-      "perigee_km": 35753.7,
-      "apogee_km": 35819.5,
+      "perigee_km": 35753.9,
+      "apogee_km": 35819.2,
       "velocity_kms": 3.07
     },
     {
@@ -338,10 +338,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.04,
-      "epoch": "2026-12-31T20:01:25.356000",
-      "period_min": 1436.12,
+      "epoch": "2027-01-01T11:53:19.891968",
+      "period_min": 1436.11,
       "perigee_km": 35759.1,
-      "apogee_km": 35815.0,
+      "apogee_km": 35814.7,
       "velocity_kms": 3.07
     },
     {
@@ -351,10 +351,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.07,
-      "epoch": "2026-12-31T19:34:02.892000",
+      "epoch": "2027-01-01T11:40:21.135072",
       "period_min": 1436.09,
-      "perigee_km": 35759.7,
-      "apogee_km": 35813.1,
+      "perigee_km": 35759.8,
+      "apogee_km": 35813.0,
       "velocity_kms": 3.07
     },
     {
@@ -364,10 +364,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.03,
-      "epoch": "2026-12-31T20:22:04.763136",
+      "epoch": "2027-01-01T23:11:48.345792",
       "period_min": 1436.09,
-      "perigee_km": 35761.8,
-      "apogee_km": 35811.4,
+      "perigee_km": 35762.0,
+      "apogee_km": 35811.1,
       "velocity_kms": 3.07
     },
     {
@@ -377,10 +377,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.03,
-      "epoch": "2026-12-31T18:52:01.740000",
+      "epoch": "2027-01-01T11:50:20.179104",
       "period_min": 1436.09,
-      "perigee_km": 35768.8,
-      "apogee_km": 35804.3,
+      "perigee_km": 35768.7,
+      "apogee_km": 35804.2,
       "velocity_kms": 3.07
     },
     {
@@ -390,10 +390,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.06,
-      "epoch": "2026-12-31T20:46:42.000096",
+      "epoch": "2027-01-01T11:42:20.944224",
       "period_min": 1436.04,
       "perigee_km": 35770.8,
-      "apogee_km": 35800.3,
+      "apogee_km": 35800.1,
       "velocity_kms": 3.07
     },
     {
@@ -403,10 +403,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.08,
-      "epoch": "2026-12-31T20:53:13.562304",
+      "epoch": "2027-01-01T23:11:48.345792",
       "period_min": 1436.1,
-      "perigee_km": 35773.2,
-      "apogee_km": 35800.2,
+      "perigee_km": 35772.8,
+      "apogee_km": 35800.4,
       "velocity_kms": 3.07
     },
     {
@@ -415,11 +415,11 @@
       "object_id": "2015-041A",
       "operator": "ISRO",
       "orbit_type": "GEO",
-      "inclination_deg": 2.42,
-      "epoch": "2026-12-31T20:39:52.884000",
+      "inclination_deg": 2.43,
+      "epoch": "2027-01-01T22:47:28.345632",
       "period_min": 1436.08,
-      "perigee_km": 35774.5,
-      "apogee_km": 35798.1,
+      "perigee_km": 35774.4,
+      "apogee_km": 35798.2,
       "velocity_kms": 3.07
     },
     {
@@ -429,23 +429,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.08,
-      "epoch": "2026-12-31T19:40:39.823104",
+      "epoch": "2027-01-01T23:05:56.512032",
       "period_min": 1436.08,
-      "perigee_km": 35774.7,
-      "apogee_km": 35797.8,
-      "velocity_kms": 3.07
-    },
-    {
-      "name": "GSAT-N2 (GSAT-20)",
-      "norad_id": 62028,
-      "object_id": "2024-214A",
-      "operator": "ISRO",
-      "orbit_type": "GEO",
-      "inclination_deg": 0.06,
-      "epoch": "2026-12-31T19:54:53.499168",
-      "period_min": 1436.11,
-      "perigee_km": 35775.9,
-      "apogee_km": 35797.7,
+      "perigee_km": 35774.9,
+      "apogee_km": 35797.4,
       "velocity_kms": 3.07
     },
     {
@@ -455,10 +442,23 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.03,
-      "epoch": "2026-12-31T20:46:42.000096",
-      "period_min": 1436.09,
-      "perigee_km": 35776.1,
+      "epoch": "2027-01-01T23:22:22.729152",
+      "period_min": 1436.08,
+      "perigee_km": 35775.8,
       "apogee_km": 35796.7,
+      "velocity_kms": 3.07
+    },
+    {
+      "name": "GSAT-N2 (GSAT-20)",
+      "norad_id": 62028,
+      "object_id": "2024-214A",
+      "operator": "ISRO",
+      "orbit_type": "GEO",
+      "inclination_deg": 0.06,
+      "epoch": "2027-01-01T23:05:56.512032",
+      "period_min": 1436.11,
+      "perigee_km": 35776.3,
+      "apogee_km": 35797.3,
       "velocity_kms": 3.07
     },
     {
@@ -468,10 +468,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.08,
-      "epoch": "2026-12-31T20:50:55.151232",
+      "epoch": "2027-01-01T21:56:29.541984",
       "period_min": 1436.11,
-      "perigee_km": 35777.3,
-      "apogee_km": 35796.5,
+      "perigee_km": 35777.6,
+      "apogee_km": 35796.2,
       "velocity_kms": 3.07
     },
     {
@@ -481,10 +481,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 3.26,
-      "epoch": "2026-12-31T13:37:01.130016",
+      "epoch": "2027-01-01T22:06:47.442816",
       "period_min": 1436.11,
-      "perigee_km": 35777.7,
-      "apogee_km": 35795.8,
+      "perigee_km": 35778.1,
+      "apogee_km": 35795.5,
       "velocity_kms": 3.07
     },
     {
@@ -494,10 +494,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.04,
-      "epoch": "2026-12-31T20:45:49.587264",
+      "epoch": "2027-01-01T08:56:53.168640",
       "period_min": 1436.1,
       "perigee_km": 35779.6,
-      "apogee_km": 35793.7,
+      "apogee_km": 35793.6,
       "velocity_kms": 3.07
     },
     {
@@ -506,11 +506,11 @@
       "object_id": "2016-060A",
       "operator": "ISRO",
       "orbit_type": "GEO",
-      "inclination_deg": 0.02,
-      "epoch": "2026-12-31T20:22:04.763136",
+      "inclination_deg": 0.03,
+      "epoch": "2027-01-01T23:11:48.030432",
       "period_min": 1436.11,
       "perigee_km": 35780.6,
-      "apogee_km": 35793.2,
+      "apogee_km": 35793.1,
       "velocity_kms": 3.07
     },
     {
@@ -520,10 +520,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.04,
-      "epoch": "2026-12-31T19:34:02.260416",
-      "period_min": 1436.08,
-      "perigee_km": 35782.7,
-      "apogee_km": 35789.9,
+      "epoch": "2027-01-01T23:28:17.593824",
+      "period_min": 1436.07,
+      "perigee_km": 35783.0,
+      "apogee_km": 35789.3,
       "velocity_kms": 3.07
     },
     {
@@ -533,10 +533,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 0.02,
-      "epoch": "2026-12-31T20:26:51.808128",
-      "period_min": 1436.12,
-      "perigee_km": 35783.2,
-      "apogee_km": 35791.0,
+      "epoch": "2027-01-01T11:50:20.179104",
+      "period_min": 1436.11,
+      "perigee_km": 35783.3,
+      "apogee_km": 35790.4,
       "velocity_kms": 3.07
     },
     {
@@ -545,10 +545,10 @@
       "object_id": "2003-018A",
       "operator": "ISRO",
       "orbit_type": "GEO",
-      "inclination_deg": 11.55,
-      "epoch": "2026-12-31T08:03:25.573824",
+      "inclination_deg": 11.56,
+      "epoch": "2027-01-01T19:57:44.799264",
       "period_min": 1442.06,
-      "perigee_km": 35857.8,
+      "perigee_km": 35857.6,
       "apogee_km": 35948.9,
       "velocity_kms": 3.07
     },
@@ -559,10 +559,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 11.74,
-      "epoch": "2026-12-31T10:53:07.958112",
-      "period_min": 1450.6,
-      "perigee_km": 36053.3,
-      "apogee_km": 36086.7,
+      "epoch": "2027-01-01T19:10:11.852256",
+      "period_min": 1450.59,
+      "perigee_km": 36053.2,
+      "apogee_km": 36086.5,
       "velocity_kms": 3.06
     },
     {
@@ -572,10 +572,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 5.81,
-      "epoch": "2026-12-31T15:51:40.032864",
-      "period_min": 1456.61,
-      "perigee_km": 36154.8,
-      "apogee_km": 36219.3,
+      "epoch": "2027-01-01T21:31:36.304608",
+      "period_min": 1456.59,
+      "perigee_km": 36154.9,
+      "apogee_km": 36218.8,
       "velocity_kms": 3.06
     },
     {
@@ -585,10 +585,10 @@
       "operator": "ISRO",
       "orbit_type": "GEO",
       "inclination_deg": 2.71,
-      "epoch": "2026-12-31T16:05:21.868800",
-      "period_min": 1461.62,
-      "perigee_km": 36282.2,
-      "apogee_km": 36287.1,
+      "epoch": "2027-01-01T17:40:57.895680",
+      "period_min": 1461.61,
+      "perigee_km": 36282.1,
+      "apogee_km": 36286.9,
       "velocity_kms": 3.06
     }
   ]
